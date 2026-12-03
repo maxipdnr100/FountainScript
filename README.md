@@ -2,7 +2,7 @@
 FountainScript is a fast, clean, fully offline screenwriting app for Android, built for people who write screenplays in plain text Fountain. It parses Fountain as you type, detects scenes, action and dialogue, keeps your projects organised, and exports a properly paginated PDF — plus TXT, Fountain and Final Draft files. Everything runs on the device: no account, no cloud, no ads, no tracking, no subscription. Available in English, Spanish (Spain) and Spanish (Argentina), in light and dark themes, and it hands your script to its companion app FountainSet with one button when you want to turn it into a technical script or shot list.
 
 <p align="center">
-  <img src="docs/screenshots/logo.png" alt="FountainScript logo" width="120">
+  <img width="192" height="192" alt="logo-192" src="https://github.com/user-attachments/assets/ac95e7f9-6620-4f6d-9f8a-79130aa4151d" />
 </p>
 
 <p align="center">
@@ -28,6 +28,9 @@ FountainScript is a fast, clean, fully offline screenwriting app for Android, bu
 -->
 
 ---
+<p align="center">
+  <img width="1024" height="500" alt="feature-graphic-1024x500" src="https://github.com/user-attachments/assets/b02b1bc4-39ca-45d5-85df-0402b29b85be" />
+</p>
 
 **FountainScript** is a screenwriting app for Android that works on `.fountain` files: plain text, no lock-in, no proprietary format. It is built for writers who want a small tool that opens instantly, never loses a word, and prints a screenplay that looks like a screenplay.
 
@@ -100,21 +103,17 @@ FountainScript is a fast, clean, fully offline screenwriting app for Android, bu
 ## Screenshots
 
 <p align="center">
-  <img src="docs/screenshots/editor.png" alt="FountainScript editor with live Fountain highlighting" width="240">
-  <img src="docs/screenshots/preview.png" alt="Paginated screenplay preview" width="240">
-  <img src="docs/screenshots/stats.png" alt="Script statistics" width="240">
+  <img width="1080" height="1920" alt="03_breakdown_1080x1920" src="https://github.com/user-attachments/assets/64749674-205c-4823-92d9-847a6982da37" />
+  <img width="1080" height="1920" alt="02_preview_1080x1920" src="https://github.com/user-attachments/assets/fc28f552-dc01-47c6-a4bb-292eb83ae939" />
+  <img width="1080" height="1920" alt="01_editor_1080x1920" src="https://github.com/user-attachments/assets/4486aeb0-80d2-4cc4-88e4-a87a16f57b96" />
 </p>
 
 <p align="center">
-  <img src="docs/screenshots/v30_breakdown.png" alt="Breakdown of characters, props and tags" width="240">
-  <img src="docs/screenshots/export.png" alt="Export screen with PDF options" width="240">
-  <img src="docs/screenshots/spanish.png" alt="FountainScript in Spanish" width="240">
-</p>
 
-<p align="center">
-  <img src="docs/screenshots/focus_mode.png" alt="Focus mode" width="240">
-  <img src="docs/screenshots/setup.png" alt="Page and print setup" width="240">
-  <img src="docs/screenshots/v30_versions.png" alt="Project versions" width="240">
+  <img width="1080" height="1920" alt="06_about_1080x1920" src="https://github.com/user-attachments/assets/71ed28f1-ee1d-443b-a04a-1887e57315a1" />
+  <img width="1080" height="1920" alt="05_settings_1080x1920" src="https://github.com/user-attachments/assets/0dbab957-0f82-404a-b301-9e110c87b860" />
+  <img width="1080" height="1920" alt="04_export_1080x1920" src="https://github.com/user-attachments/assets/b19e594c-ba88-49c5-82bd-d1c500b10c0a" />
+
 </p>
 
 > The screenshots in `docs/screenshots/` are real renders of the app's own widgets, not mockups. They are captured on a 720×1280 render surface and shown here at 240 px wide.
