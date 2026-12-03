@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Export — FountainScript</title>
+<meta name="description" content="Export a paginated PDF, plain text, Fountain, Final Draft or a project archive, then share it.">
+<meta name="theme-color" content="#6B5B95" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1C1B1F" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Export — FountainScript">
+<meta property="og:description" content="Export a paginated PDF, plain text, Fountain, Final Draft or a project archive, then share it.">
+<meta property="og:image" content="https://maxipdnr100.github.io/FountainScript/assets/feature-graphic-1024x500.png">
+<meta property="og:url" content="https://maxipdnr100.github.io/FountainScript/export.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/logo/logo-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="assets/logo/logo-192.png">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
+  <defs>
+    <symbol id="mark" viewBox="0 0 100 100"><path d="M 70,16 C 86,26 88,46 78,60 C 70,72 54,86 38,94 C 46,82 52,72 48,62 C 36,58 24,48 22,36 C 19,20 33,8 50,10 C 58,11 65,12 70,16 Z" fill="currentColor"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></symbol>
+  </defs>
+</svg>
+
+<div class="wrap">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="index.html">
+      <svg width="30" height="30" aria-hidden="true"><use href="#mark"/></svg>
+      <span>FountainScript<small>Documentation</small></span>
+    </a>
+    <nav aria-label="Documentation">
+      <div class="nav-group"><p>Getting started</p><ul><li><a href="index.html">Overview</a></li><li><a href="install.html">Install</a></li></ul></div><div class="nav-group"><p>Using FountainScript</p><ul><li><a href="writing.html">Writing</a></li><li><a href="preview.html">Preview & pages</a></li><li><a href="production.html">Production & breakdown</a></li><li><a href="projects.html">Projects & versions</a></li><li><a href="export.html" aria-current="page">Export</a></li><li><a href="settings.html">Settings</a></li></ul></div><div class="nav-group"><p>More</p><ul><li><a href="fountainset.html">FountainSet</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="faq.html">FAQ</a></li><li><a href="changelog.html">Release notes</a></li></ul></div>
+    </nav>
+    <div class="sidebar-foot">
+      Version 3.0.5 &middot; MIT<br>
+      <a href="https://github.com/maxipdnr100/FountainScript">Repository on GitHub</a>
+    </div>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <button class="icon-btn" id="nav-toggle" type="button" aria-controls="sidebar" aria-expanded="false" aria-label="Open navigation">
+        <svg aria-hidden="true"><use href="#i-menu"/></svg>
+      </button>
+      <a class="brand" href="index.html">
+        <svg width="26" height="26" aria-hidden="true"><use href="#mark"/></svg>
+        <span>FountainScript</span>
+      </a>
+      <span class="spacer"></span>
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch theme" aria-pressed="false">
+        <svg class="i-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        <svg class="i-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+      </button>
+    </div>
+
+    <main class="content" id="main">
+
+<h1>Export</h1>
+<p class="lead">The Export tab turns a project into a file. Every result can be shared
+straight to any app on the device.</p>
+
+<h2 id="formats">Formats</h2>
+<div class="table-wrap">
+<table>
+<thead><tr><th>Format</th><th>Extension</th><th>What you get</th></tr></thead>
+<tbody>
+<tr><td>PDF</td><td><code>.pdf</code></td><td>A paginated screenplay: title page, 12 pt Courier Prime, 1&quot;/1.5&quot; margins, page numbers, <code>(MORE)</code> / <code>(CONT'D)</code>, dual dialogue, scene numbers, optional watermark and revision page colours</td></tr>
+<tr><td>Plain text</td><td><code>.txt</code></td><td>The script as readable text, no formatting</td></tr>
+<tr><td>Fountain</td><td><code>.fountain</code></td><td>The project merged into one clean Fountain document</td></tr>
+<tr><td>Final Draft</td><td><code>.fdx</code></td><td>Final Draft XML with title page and paragraph types, for Final Draft and compatible apps</td></tr>
+<tr><td>Project archive</td><td><code>.zip</code></td><td>Every document plus settings, for backup or moving to another device</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="pdf">The PDF</h2>
+<p>The layout is a Dart translation of <a href="https://github.com/ifrost/afterwriting-labs">Afterwriting</a>
+by Piotr Jamróz (MIT), so a FountainScript PDF matches what that reference
+implementation produces: the same print profile, the same line breaks, the same
+continuation cues.</p>
+<ul>
+  <li>US Letter or A4, chosen in page setup.</li>
+  <li>Title page with title, credit, author, draft date and contact.</li>
+  <li>Page numbers, and scene numbers when you switch them on.</li>
+  <li>Watermark text and revision page colours, if you use them.</li>
+  <li>The title page is always black on white; the app theme never reaches the page.</li>
+</ul>
+
+<h2 id="share">Sharing</h2>
+<p>After an export, share the file to any app on the device — mail, a chat, a cloud app
+you installed yourself. FountainScript does the export locally; the app does not upload
+anything.</p>
+
+<h2 id="version">Automatic version</h2>
+<p>Each PDF export also stores a version of the project, so the exact text you sent can
+be opened again later. See <a href="projects.html#versions">Versions</a>.</p>
+
+<h2 id="fountainset">Send to FountainSet</h2>
+<p>If you use <a href="fountainset.html">FountainSet</a>, the Export tab can hand it the
+current script instead of writing a file. The project is saved first, so what is sent is
+exactly what you see.</p>
+
+<nav class="pager" aria-label="Page navigation"><a href="projects.html"><small>Previous</small>&larr; Projects & versions</a><a class="next" href="settings.html"><small>Next</small>Settings &rarr;</a></nav>
+      <footer class="site">
+        <p class="tag">Write it in plain text. Keep it on your device.</p>
+        <p>FountainScript is released under the MIT License. PDF layout and parser after
+        <a href="https://github.com/ifrost/afterwriting-labs">Afterwriting</a> by Piotr Jamróz (MIT).
+        Courier Prime by Quote-Unquote Apps (SIL OFL 1.1).</p>
+        <p><a href="https://github.com/maxipdnr100/FountainScript">Source and releases</a> &middot; <a href="https://github.com/maxipdnr100/FountainScript/issues">Issues</a> &middot; <a href="privacy.html">Privacy</a></p>
+      </footer>
+    </main>
+  </div>
+</div>
+<div class="scrim"></div>
+</body>
+</html>

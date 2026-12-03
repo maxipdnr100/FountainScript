@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Production & breakdown — FountainScript</title>
+<meta name="description" content="Revision colours, locked page numbers and the breakdown of characters, props and tags.">
+<meta name="theme-color" content="#6B5B95" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1C1B1F" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Production & breakdown — FountainScript">
+<meta property="og:description" content="Revision colours, locked page numbers and the breakdown of characters, props and tags.">
+<meta property="og:image" content="https://maxipdnr100.github.io/FountainScript/assets/feature-graphic-1024x500.png">
+<meta property="og:url" content="https://maxipdnr100.github.io/FountainScript/production.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/logo/logo-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="assets/logo/logo-192.png">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
+  <defs>
+    <symbol id="mark" viewBox="0 0 100 100"><path d="M 70,16 C 86,26 88,46 78,60 C 70,72 54,86 38,94 C 46,82 52,72 48,62 C 36,58 24,48 22,36 C 19,20 33,8 50,10 C 58,11 65,12 70,16 Z" fill="currentColor"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></symbol>
+  </defs>
+</svg>
+
+<div class="wrap">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="index.html">
+      <svg width="30" height="30" aria-hidden="true"><use href="#mark"/></svg>
+      <span>FountainScript<small>Documentation</small></span>
+    </a>
+    <nav aria-label="Documentation">
+      <div class="nav-group"><p>Getting started</p><ul><li><a href="index.html">Overview</a></li><li><a href="install.html">Install</a></li></ul></div><div class="nav-group"><p>Using FountainScript</p><ul><li><a href="writing.html">Writing</a></li><li><a href="preview.html">Preview & pages</a></li><li><a href="production.html" aria-current="page">Production & breakdown</a></li><li><a href="projects.html">Projects & versions</a></li><li><a href="export.html">Export</a></li><li><a href="settings.html">Settings</a></li></ul></div><div class="nav-group"><p>More</p><ul><li><a href="fountainset.html">FountainSet</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="faq.html">FAQ</a></li><li><a href="changelog.html">Release notes</a></li></ul></div>
+    </nav>
+    <div class="sidebar-foot">
+      Version 3.0.5 &middot; MIT<br>
+      <a href="https://github.com/maxipdnr100/FountainScript">Repository on GitHub</a>
+    </div>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <button class="icon-btn" id="nav-toggle" type="button" aria-controls="sidebar" aria-expanded="false" aria-label="Open navigation">
+        <svg aria-hidden="true"><use href="#i-menu"/></svg>
+      </button>
+      <a class="brand" href="index.html">
+        <svg width="26" height="26" aria-hidden="true"><use href="#mark"/></svg>
+        <span>FountainScript</span>
+      </a>
+      <span class="spacer"></span>
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch theme" aria-pressed="false">
+        <svg class="i-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        <svg class="i-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+      </button>
+    </div>
+
+    <main class="content" id="main">
+
+<h1>Production &amp; breakdown</h1>
+<p class="lead">Production Mode is optional and switched on per project. It is off for
+every new project.</p>
+
+<h2 id="mode">Production Mode</h2>
+<ul>
+  <li><strong>Revision colours</strong> — White, Blue, Pink, Yellow and Green — mark the
+      pages of this draft in the editor, the preview and the PDF, with margin marks in
+      Write and View.</li>
+  <li><strong>Revision history</strong> is read-only: it records what changed and when,
+      but it is not a second copy of the script.</li>
+  <li><strong>Locked page numbers</strong> keep the pages that already exist at their
+      numbers. New pages take <code>12A</code>-style labels, and insertions are written
+      <code>12A*</code>, <code>12B*</code>. <em>Unlock pages</em> and <em>Renumber all</em>
+      undo that when a draft is done.</li>
+</ul>
+
+<h2 id="breakdown">Breakdown</h2>
+<p>Tags in a scene heading become a list of what the scene needs:</p>
+<pre><code>INT. CAR - NIGHT #MIKE #KEYS</code></pre>
+<p>Tags are grouped as <strong>Characters</strong>, <strong>Props</strong> and
+<strong>Others</strong>. Characters and props are ordered by use, most used first, and the
+character who appears most is marked with a star; someone who appears once comes last.
+Tapping an entry jumps to its first scene.</p>
+<div class="table-wrap">
+<table>
+<thead><tr><th>Export</th><th>What you get</th></tr></thead>
+<tbody>
+<tr><td>PDF</td><td>A breakdown table with the full scene heading</td></tr>
+<tr><td>Excel</td><td>Scene # &middot; Page &middot; INT/EXT &middot; Location &middot; Time / Moment &middot; Characters &middot; Props &middot; Others / Tags &middot; Notes — wrapped text, autofilter on, header row frozen</td></tr>
+</tbody>
+</table>
+</div>
+<p>Both can be produced by scene or by category. Breakdown tags stay out of the preview
+and the PDF unless you switch them on.</p>
+
+<h2 id="heading">How headings are read</h2>
+<p>Headings are split on the first <code>" - "</code> after
+<code>INT.</code>/<code>EXT.</code>, <code>EXT./INT.</code>, <code>INT/EXT</code> or
+<code>I/E</code>, so the moment can be anything — <code>DAY</code>, <code>NIGHT</code>,
+<code>TARDE</code>, <code>NOCHE</code>, <code>MOMENTS LATER</code>,
+<code>CONTINUOUS</code>, <code>FLASHBACK</code> — and is never discarded. Tags are
+removed before the split.</p>
+
+<nav class="pager" aria-label="Page navigation"><a href="preview.html"><small>Previous</small>&larr; Preview & pages</a><a class="next" href="projects.html"><small>Next</small>Projects & versions &rarr;</a></nav>
+      <footer class="site">
+        <p class="tag">Write it in plain text. Keep it on your device.</p>
+        <p>FountainScript is released under the MIT License. PDF layout and parser after
+        <a href="https://github.com/ifrost/afterwriting-labs">Afterwriting</a> by Piotr Jamróz (MIT).
+        Courier Prime by Quote-Unquote Apps (SIL OFL 1.1).</p>
+        <p><a href="https://github.com/maxipdnr100/FountainScript">Source and releases</a> &middot; <a href="https://github.com/maxipdnr100/FountainScript/issues">Issues</a> &middot; <a href="privacy.html">Privacy</a></p>
+      </footer>
+    </main>
+  </div>
+</div>
+<div class="scrim"></div>
+</body>
+</html>

@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Overview</title>
+<meta name="description" content="FountainScript — a fast, clean, offline Fountain screenwriting app for Android.">
+<meta name="theme-color" content="#6B5B95" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1C1B1F" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Overview">
+<meta property="og:description" content="FountainScript — a fast, clean, offline Fountain screenwriting app for Android.">
+<meta property="og:image" content="https://maxipdnr100.github.io/FountainScript/assets/feature-graphic-1024x500.png">
+<meta property="og:url" content="https://maxipdnr100.github.io/FountainScript/index.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/logo/logo-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="assets/logo/logo-192.png">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
+  <defs>
+    <symbol id="mark" viewBox="0 0 100 100"><path d="M 70,16 C 86,26 88,46 78,60 C 70,72 54,86 38,94 C 46,82 52,72 48,62 C 36,58 24,48 22,36 C 19,20 33,8 50,10 C 58,11 65,12 70,16 Z" fill="currentColor"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></symbol>
+  </defs>
+</svg>
+
+<div class="wrap">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="index.html">
+      <svg width="30" height="30" aria-hidden="true"><use href="#mark"/></svg>
+      <span>FountainScript<small>Documentation</small></span>
+    </a>
+    <nav aria-label="Documentation">
+      <div class="nav-group"><p>Getting started</p><ul><li><a href="index.html" aria-current="page">Overview</a></li><li><a href="install.html">Install</a></li></ul></div><div class="nav-group"><p>Using FountainScript</p><ul><li><a href="writing.html">Writing</a></li><li><a href="preview.html">Preview & pages</a></li><li><a href="production.html">Production & breakdown</a></li><li><a href="projects.html">Projects & versions</a></li><li><a href="export.html">Export</a></li><li><a href="settings.html">Settings</a></li></ul></div><div class="nav-group"><p>More</p><ul><li><a href="fountainset.html">FountainSet</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="faq.html">FAQ</a></li><li><a href="changelog.html">Release notes</a></li></ul></div>
+    </nav>
+    <div class="sidebar-foot">
+      Version 3.0.5 &middot; MIT<br>
+      <a href="https://github.com/maxipdnr100/FountainScript">Repository on GitHub</a>
+    </div>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <button class="icon-btn" id="nav-toggle" type="button" aria-controls="sidebar" aria-expanded="false" aria-label="Open navigation">
+        <svg aria-hidden="true"><use href="#i-menu"/></svg>
+      </button>
+      <a class="brand" href="index.html">
+        <svg width="26" height="26" aria-hidden="true"><use href="#mark"/></svg>
+        <span>FountainScript</span>
+      </a>
+      <span class="spacer"></span>
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch theme" aria-pressed="false">
+        <svg class="i-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        <svg class="i-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+      </button>
+    </div>
+
+    <main class="content" id="main">
+
+<section class="hero">
+  <svg class="mark" aria-hidden="true"><use href="#mark"/></svg>
+  <h1>FountainScript</h1>
+  <p class="tagline">A fast, clean, offline screenwriting app for Android.</p>
+  <p class="promise">Write in Fountain. See your pages. Export a real screenplay PDF.</p>
+  <div class="btn-row">
+    <a class="btn" href="https://github.com/maxipdnr100/FountainScript/releases/latest">Download for Android</a>
+    <a class="btn ghost" href="install.html">Installation guide</a>
+  </div>
+  <ul class="chips">
+    <li>Android 5.0+</li>
+    <li>24.6 MB APK</li>
+    <li>MIT licensed</li>
+    <li>No network permission</li>
+    <li>English &middot; Español</li>
+  </ul>
+</section>
+
+<p class="lead">FountainScript works on <code>.fountain</code> files: plain text, no lock-in,
+no proprietary format. It is built for writers who want a small tool that opens
+instantly, never loses a word, and prints a screenplay that looks like a screenplay.</p>
+
+<div class="callout privacy">
+  <span class="label">Offline by design</span>
+  <p>The release build does not request the <code>INTERNET</code> permission. There is no
+  account, no cloud, no analytics, no crash reporting, no advertising SDK and nothing
+  to purchase. Projects live in the app's own storage or in a file you export.</p>
+</div>
+
+<h2 id="features">What it does</h2>
+
+<div class="feature-list">
+  <div>
+    <h3>Fountain, as you type</h3>
+    <p>Title page, scene headings, action, character cues, dialogue, parentheticals,
+    transitions, sections, synopsis, centred text, notes, boneyard comments, dual
+    dialogue, forced elements, page breaks and scene numbers — parsed live with
+    syntax highlighting.</p>
+  </div>
+  <div>
+    <h3>Smart keys</h3>
+    <p><kbd>Enter</kbd> moves from a character cue to dialogue and from dialogue to the
+    next element; <kbd>Tab</kbd> cycles element types. Character names autocomplete,
+    learned from the script you are writing.</p>
+  </div>
+  <div>
+    <h3>Structure and analysis</h3>
+    <p>A scene navigator with search, stats for pages, scenes, dialogue and action
+    balance, per-act pages, INT/EXT and DAY/NIGHT splits, and the most used words.</p>
+  </div>
+  <div>
+    <h3>Production Mode</h3>
+    <p>Off by default. Revision colours for this draft, locked page numbers so new
+    pages become <code>12A</code>, and a read-only revision history.</p>
+  </div>
+  <div>
+    <h3>Breakdown</h3>
+    <p>Characters, props and other tags read from headings such as
+    <code>INT. CAR - NIGHT #MIKE #KEYS</code>, with tap-to-jump and export to PDF
+    or Excel.</p>
+  </div>
+  <div>
+    <h3>Versions and backups</h3>
+    <p>Named versions inside a project — save, rename, open as a copy, restore — plus
+    backup and restore as a <code>.zip</code> through the system file picker.</p>
+  </div>
+  <div>
+    <h3>Real screenplay PDF</h3>
+    <p>US Letter or A4, Courier Prime 12 pt, correct margins, page numbers,
+    <code>(MORE)</code> / <code>(CONT'D)</code>, dual dialogue, title page, optional
+    watermark and revision page colours.</p>
+  </div>
+  <div>
+    <h3>Export anywhere</h3>
+    <p>PDF, plain text, Fountain, Final Draft <code>.fdx</code> and a project archive —
+    each one shareable to any app on the device.</p>
+  </div>
+  <div>
+    <h3>Works with FountainSet</h3>
+    <p>One button in the Export tab hands the saved script to the companion app for
+    technical scripts and shot lists. <a href="fountainset.html">How it works</a>.</p>
+  </div>
+</div>
+
+<h2 id="screenshots">Screenshots</h2>
+<p>Real renders of the app's own widgets on a sample script, not mockups.</p>
+<div class="gallery">
+  <figure><img src="assets/screenshots/01_editor_1080x1920.png" width="1080" height="1920" loading="lazy" alt="The editor with Fountain syntax highlighting and the word, scene and page counter."><figcaption>Editor</figcaption></figure>
+  <figure><img src="assets/screenshots/02_preview_1080x1920.png" width="1080" height="1920" loading="lazy" alt="The Preview tab showing paginated screenplay pages."><figcaption>Preview</figcaption></figure>
+  <figure><img src="assets/screenshots/03_breakdown_1080x1920.png" width="1080" height="1920" loading="lazy" alt="The Breakdown tab grouping characters and props by tag."><figcaption>Breakdown</figcaption></figure>
+  <figure><img src="assets/screenshots/04_export_1080x1920.png" width="1080" height="1920" loading="lazy" alt="The Export tab with PDF, text and Fountain options."><figcaption>Export</figcaption></figure>
+  <figure><img src="assets/screenshots/05_settings_1080x1920.png" width="1080" height="1920" loading="lazy" alt="Settings with language, theme colour and page options."><figcaption>Settings</figcaption></figure>
+  <figure><img src="assets/screenshots/06_about_1080x1920.png" width="1080" height="1920" loading="lazy" alt="The About tab with the offline Fountain guide and open source licenses."><figcaption>About</figcaption></figure>
+</div>
+
+<h2 id="next">Where to start</h2>
+<div class="cards">
+  <a class="card" href="install.html"><b>Install it</b><span>Download the APK, verify it, or build the app from source.</span></a>
+  <a class="card" href="writing.html"><b>Write in Fountain</b><span>The editor, smart keys and the full syntax reference.</span></a>
+  <a class="card" href="export.html"><b>Export</b><span>PDF, text, Fountain, Final Draft and project archives.</span></a>
+  <a class="card" href="faq.html"><b>FAQ</b><span>Updates, backups, the desktop build, licensing.</span></a>
+</div>
+
+<nav class="pager" aria-label="Page navigation"><a class="next" href="install.html"><small>Next</small>Install &rarr;</a></nav>
+      <footer class="site">
+        <p class="tag">Write it in plain text. Keep it on your device.</p>
+        <p>FountainScript is released under the MIT License. PDF layout and parser after
+        <a href="https://github.com/ifrost/afterwriting-labs">Afterwriting</a> by Piotr Jamróz (MIT).
+        Courier Prime by Quote-Unquote Apps (SIL OFL 1.1).</p>
+        <p><a href="https://github.com/maxipdnr100/FountainScript">Source and releases</a> &middot; <a href="https://github.com/maxipdnr100/FountainScript/issues">Issues</a> &middot; <a href="privacy.html">Privacy</a></p>
+      </footer>
+    </main>
+  </div>
+</div>
+<div class="scrim"></div>
+</body>
+</html>

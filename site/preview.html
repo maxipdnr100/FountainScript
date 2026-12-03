@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preview & pages — FountainScript</title>
+<meta name="description" content="See the paginated pages, tune the printed page and know how the PDF will look.">
+<meta name="theme-color" content="#6B5B95" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1C1B1F" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Preview & pages — FountainScript">
+<meta property="og:description" content="See the paginated pages, tune the printed page and know how the PDF will look.">
+<meta property="og:image" content="https://maxipdnr100.github.io/FountainScript/assets/feature-graphic-1024x500.png">
+<meta property="og:url" content="https://maxipdnr100.github.io/FountainScript/preview.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/logo/logo-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="assets/logo/logo-192.png">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
+  <defs>
+    <symbol id="mark" viewBox="0 0 100 100"><path d="M 70,16 C 86,26 88,46 78,60 C 70,72 54,86 38,94 C 46,82 52,72 48,62 C 36,58 24,48 22,36 C 19,20 33,8 50,10 C 58,11 65,12 70,16 Z" fill="currentColor"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></symbol>
+  </defs>
+</svg>
+
+<div class="wrap">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="index.html">
+      <svg width="30" height="30" aria-hidden="true"><use href="#mark"/></svg>
+      <span>FountainScript<small>Documentation</small></span>
+    </a>
+    <nav aria-label="Documentation">
+      <div class="nav-group"><p>Getting started</p><ul><li><a href="index.html">Overview</a></li><li><a href="install.html">Install</a></li></ul></div><div class="nav-group"><p>Using FountainScript</p><ul><li><a href="writing.html">Writing</a></li><li><a href="preview.html" aria-current="page">Preview & pages</a></li><li><a href="production.html">Production & breakdown</a></li><li><a href="projects.html">Projects & versions</a></li><li><a href="export.html">Export</a></li><li><a href="settings.html">Settings</a></li></ul></div><div class="nav-group"><p>More</p><ul><li><a href="fountainset.html">FountainSet</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="faq.html">FAQ</a></li><li><a href="changelog.html">Release notes</a></li></ul></div>
+    </nav>
+    <div class="sidebar-foot">
+      Version 3.0.5 &middot; MIT<br>
+      <a href="https://github.com/maxipdnr100/FountainScript">Repository on GitHub</a>
+    </div>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <button class="icon-btn" id="nav-toggle" type="button" aria-controls="sidebar" aria-expanded="false" aria-label="Open navigation">
+        <svg aria-hidden="true"><use href="#i-menu"/></svg>
+      </button>
+      <a class="brand" href="index.html">
+        <svg width="26" height="26" aria-hidden="true"><use href="#mark"/></svg>
+        <span>FountainScript</span>
+      </a>
+      <span class="spacer"></span>
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch theme" aria-pressed="false">
+        <svg class="i-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        <svg class="i-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+      </button>
+    </div>
+
+    <main class="content" id="main">
+
+<h1>Preview &amp; pages</h1>
+<p class="lead">The Preview tab shows the script as pages, with the same pagination the
+PDF uses.</p>
+
+<h2 id="pages">What you see</h2>
+<ul>
+  <li>Real screenplay pagination, not a proportional guess: lines per page, dialogue
+      splits and continuation cues are laid out the way the printed page will be.</li>
+  <li>Split dialogue gets <code>(MORE)</code> at the foot of the page and
+      <code>(CONT'D)</code> on the cue that continues it.</li>
+  <li>Dual dialogue keeps its two columns.</li>
+  <li>The title page appears as its own page.</li>
+  <li>Page numbers, scene numbers and revision colours appear where the PDF puts them.</li>
+</ul>
+<p>Preview, Stats, Breakdown and Export are built the first time their tab is opened,
+and are not rebuilt while you type — they update when you pause.</p>
+
+<h2 id="setup">Page setup</h2>
+<p>The same options drive the preview and the PDF:</p>
+<div class="table-wrap">
+<table>
+<thead><tr><th>Option</th><th>What it changes</th></tr></thead>
+<tbody>
+<tr><td>Paper size</td><td>US Letter or A4</td></tr>
+<tr><td>Margins</td><td>Top, bottom, left and right, in the units the app shows</td></tr>
+<tr><td>Headers</td><td>Page numbers and header text on each page</td></tr>
+<tr><td><code>CONT'D</code></td><td>Whether a continuing character cue is marked</td></tr>
+<tr><td>Dual dialogue</td><td>Whether <code>^</code> blocks are printed side by side</td></tr>
+<tr><td>Text styles</td><td>Bold, italic and underline as written in the script</td></tr>
+<tr><td>Watermark</td><td>Text, opacity, placement and colour</td></tr>
+<tr><td>Page colours</td><td>Industry revision colours for the pages of a draft</td></tr>
+</tbody>
+</table>
+</div>
+<p>The defaults match a standard spec script: 12 pt Courier Prime, 1 inch top and
+bottom, 1.5 inch left and right, page numbers in the top right.</p>
+
+<div class="callout">
+  <span class="label">Note</span>
+  <p>The theme never reaches the page. The title page is always black on white,
+  whatever accent colour or page colour you chose for the app.</p>
+</div>
+
+<h2 id="watermark">Watermark and page colours</h2>
+<p>The watermark is optional text drawn across the page — useful for drafts and
+readers' copies. Page colours use the revision palette production offices expect, and
+they are baked into an opaque colour so the printed page and the PDF match exactly.</p>
+
+<h2 id="focus">Focus mode</h2>
+<p>Focus mode dims everything except the line you are on, optionally keeping that line
+centred like a typewriter. It is a writing aid only: nothing about it is saved into the
+script or printed.</p>
+
+<nav class="pager" aria-label="Page navigation"><a href="writing.html"><small>Previous</small>&larr; Writing</a><a class="next" href="production.html"><small>Next</small>Production & breakdown &rarr;</a></nav>
+      <footer class="site">
+        <p class="tag">Write it in plain text. Keep it on your device.</p>
+        <p>FountainScript is released under the MIT License. PDF layout and parser after
+        <a href="https://github.com/ifrost/afterwriting-labs">Afterwriting</a> by Piotr Jamróz (MIT).
+        Courier Prime by Quote-Unquote Apps (SIL OFL 1.1).</p>
+        <p><a href="https://github.com/maxipdnr100/FountainScript">Source and releases</a> &middot; <a href="https://github.com/maxipdnr100/FountainScript/issues">Issues</a> &middot; <a href="privacy.html">Privacy</a></p>
+      </footer>
+    </main>
+  </div>
+</div>
+<div class="scrim"></div>
+</body>
+</html>
