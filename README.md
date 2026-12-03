@@ -310,7 +310,7 @@ The PDF layout and the Fountain parser are a Dart translation of [Afterwriting](
 - **Courier Prime** — Quote-Unquote Apps — the bundled typeface. SIL Open Font License 1.1.
 - **Flutter** and the Dart team, plus the open-source packages this app depends on (`flutter_riverpod`, `pdf`, `sqflite`, `file_picker`, `share_plus`, `path_provider`, `package_info_plus`, `archive`, `intl`, `url_launcher`).
 - **Fountain** — the plain-text screenplay format, and the community that keeps it simple.
-- Created and maintained by **YOUR NAME**.
+- Created and maintained by **MÁXIMO PEDERNERA**. With love from Argentina.
 
 ---
 
