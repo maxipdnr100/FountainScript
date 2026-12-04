@@ -6,7 +6,7 @@ FountainScript is a fast, clean, fully offline screenwriting app for Android, bu
 </p>
 
 <p align="center">
-  <b>A fast, clean, offline screenwriting app for Android.</b><br>
+  <b>A fast, clean, offline screenwriting app for Android and Windows.</b><br>
   Write in Fountain. See your pages. Export a real screenplay PDF.<br>
   No ads. No account. No cloud. No tracking.
 </p>
@@ -139,9 +139,27 @@ sha256sum FountainScript-3.0.5-release.apk
 
 The APK is distributed only through GitHub Releases, never committed to the repository.
 
-### Desktop
+## Install on Windows
 
-The repository also contains a Windows desktop target (`windows/`). It is a development build rather than an officially distributed one: project data is stored in SQLite through `sqflite_common_ffi`, so Windows needs `sqlite3.dll` next to the executable (or the `sqlite3_flutter_libs` package added and rebuilt). Android is the supported platform for this release.
+1. Download `FountainScript-Setup-3.0.5.exe` and run it. No account, no runtime
+   and no Flutter installation is needed — the engine and every DLL ship inside.
+2. Windows SmartScreen may say *"Windows protected your PC"* the first time,
+   because the executable is not code-signed: **More info → Run anyway**.
+3. Prefer no installer? Unzip `FountainScript-3.0.5-portable.zip` anywhere —
+   a USB stick works — and double-click `FountainScript.exe`. Keep the whole
+   folder together: the `.exe` next to its DLLs and `data\` folder.
+
+On Windows the app behaves like a desktop program: the window is resizable (your
+last size and position are remembered, minimum 1100×700), the layout uses the
+extra width, file dialogs are the native Windows ones, and the shortcuts are
+`Ctrl+N` new project, `Ctrl+O` open, `Ctrl+S` save, `Ctrl+Z` / `Ctrl+Shift+Z`
+undo/redo, `Ctrl+F` find, `Ctrl+E` export PDF. Right-clicking in the editor gives
+Cut / Copy / Paste / Select All.
+
+Project files are mirrored as plain `.fountain` files in
+`Documents\FountainScript\`, exports go to `Documents\FountainScript\Exports\`;
+both folders can be changed in Settings. To move work between devices, open or
+import the `.fountain` file, or restore a backup `.zip` created on Android.
 
 ## How to use
 
